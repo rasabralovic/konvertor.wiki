@@ -36,6 +36,8 @@ double mph_v_kmh(double mph) {
 
 > **OPOMBA:** Vrednosti, ki se spreminjajo (npr. tečaji valut), se **ne smejo** zapisati neposredno v kodo, ampak se pridobijo prek API-ja. API ključ shranite v datoteko `config.ini`, ki je v `.gitignore` in se ne shrani v repozitorij. Predloga je v `config.example.ini`, v README.md.
 
+## 4. Nova možnost v meniju (`src/main.cpp`)
+
 Uporabite naslednji prosti številki v meniju, npr.:
 
 ```cpp
